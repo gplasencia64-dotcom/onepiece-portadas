@@ -1,15 +1,23 @@
 {
-  "ultimo_cap": 1200,
-  "hay_novedad": false,
-  "actualizado_utc": "2026-12-07T09:18:37Z",
+  "ultimo_cap": 1201,
+  "hay_novedad": true,
+  "actualizado_utc": "2026-12-07T16:52:29Z",
   "portadas": [
+    {
+      "cap": 1201,
+      "titulo": "Capítulo 1201",
+      "subtitulo": "",
+      "fecha": "06 de diciembre de 2026",
+      "fecha_iso": "2026-12-06",
+      "archivo": "cap_1.bin"
+    },
     {
       "cap": 1200,
       "titulo": "La carta de Lily",
       "subtitulo": "La camarera de la que todo el mundo habla",
       "fecha": "29 de noviembre de 2026",
       "fecha_iso": "2026-11-29",
-      "archivo": "cap_1.bin"
+      "archivo": "cap_2.bin"
     },
     {
       "cap": 1199,
@@ -17,14 +25,6 @@
       "subtitulo": "Petición de portada : \"Por favor, que Morgans le tome una foto a Vivi (con su atuendo de Miss Wednesday, por favor) para un cartel de",
       "fecha": "22 de noviembre de 2026",
       "fecha_iso": "2026-11-22",
-      "archivo": "cap_2.bin"
-    },
-    {
-      "cap": 1198,
-      "titulo": "Isla de los monstruos",
-      "subtitulo": "Brulee le regala a Pudding unas gafas de sol de triple lente.",
-      "fecha": "8 de noviembre de 2026",
-      "fecha_iso": "2026-11-08",
       "archivo": "cap_3.bin"
     }
   ]
