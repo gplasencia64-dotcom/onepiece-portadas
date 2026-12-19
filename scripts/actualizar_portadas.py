@@ -114,8 +114,12 @@ def extraer_portada_y_datos(titulo_pag, hoy_es):
                     if sib.name == "p":
                         raw_p = limpiar(sib.get_text(" ", strip=True))
                         if raw_p:
-                            m_q = re.search(r"[:]\s*[\"«]([^\"»]{5,120})[\"»]", raw_p)
-                            subtitulo_portada = m_q.group(1).strip() if m_q else " ".join(raw_p.split()[:26])
+                            # Buscar texto entre comillas, sin límite de longitud
+                            m_q = re.search(r"[:]\s*[\"«](.+?)[\"»]", raw_p, re.DOTALL)
+                            if m_q:
+                                subtitulo_portada = m_q.group(1).strip()
+                            else:
+                                subtitulo_portada = " ".join(raw_p.split()[:40])
                             break
                     sib = sib.find_next_sibling()
                 break
