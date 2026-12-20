@@ -1,12 +1,12 @@
 {
   "ultimo_cap": 1201,
   "hay_novedad": false,
-  "actualizado_utc": "2026-12-20T08:30:47Z",
+  "actualizado_utc": "2026-12-20T16:43:29Z",
   "portadas": [
     {
       "cap": 1201,
-      "titulo": "Capítulo 1201",
-      "subtitulo": "",
+      "titulo": "Shuri",
+      "subtitulo": "Portada a color : Primera parte de la ilustración especial por los resultados de la segunda ronda del WT100 , que muestra a los 30 mejores personajes en un amplio escenario.",
       "fecha": "06 de diciembre de 2026",
       "fecha_iso": "2026-12-06",
       "archivo": "cap_1.bin"
@@ -14,7 +14,7 @@
     {
       "cap": 1200,
       "titulo": "La carta de Lily",
-      "subtitulo": "La camarera de la que todo el mundo habla",
+      "subtitulo": "La camarera de la que todo el mundo habla.",
       "fecha": "29 de noviembre de 2026",
       "fecha_iso": "2026-11-29",
       "archivo": "cap_2.bin"
