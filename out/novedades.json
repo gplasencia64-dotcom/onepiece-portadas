@@ -1,15 +1,23 @@
 {
-  "ultimo_cap": 1201,
-  "hay_novedad": false,
-  "actualizado_utc": "2026-12-21T08:47:41Z",
+  "ultimo_cap": 1202,
+  "hay_novedad": true,
+  "actualizado_utc": "2026-12-21T16:34:00Z",
   "portadas": [
+    {
+      "cap": 1202,
+      "titulo": "Quiero vivir",
+      "subtitulo": "No importa a donde vaya, nunca podrá ocultar su belleza.",
+      "fecha": "20 de diciembre de 2026",
+      "fecha_iso": "2026-12-20",
+      "archivo": "cap_1.bin"
+    },
     {
       "cap": 1201,
       "titulo": "Shuri",
       "subtitulo": "Portada a color : Primera parte de la ilustración especial por los resultados de la segunda ronda del WT100 , que muestra a los 30 mejores personajes en un amplio escenario.",
       "fecha": "06 de diciembre de 2026",
       "fecha_iso": "2026-12-06",
-      "archivo": "cap_1.bin"
+      "archivo": "cap_2.bin"
     },
     {
       "cap": 1200,
@@ -17,14 +25,6 @@
       "subtitulo": "La camarera de la que todo el mundo habla.",
       "fecha": "29 de noviembre de 2026",
       "fecha_iso": "2026-11-29",
-      "archivo": "cap_2.bin"
-    },
-    {
-      "cap": 1199,
-      "titulo": "Lo que se ha transmitido de generación en generación",
-      "subtitulo": "Por favor, que Morgans le tome una foto a Vivi (con su atuendo de Miss Wednesday, por favor) para un cartel de recompensa",
-      "fecha": "22 de noviembre de 2026",
-      "fecha_iso": "2026-11-22",
       "archivo": "cap_3.bin"
     }
   ]
